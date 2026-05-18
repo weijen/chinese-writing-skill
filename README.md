@@ -12,13 +12,13 @@
 
 > 🚩 [【吳淡如】EP5 — 為什麼你的 AI 文案這麼假？我用寫作超過 50 年的經驗告訴你 AI 寫文的 8 個地雷](https://www.youtube.com/watch?v=eIeqTmCM9Vo)
 
-影片中，吳淡如老師以超過 50 年的中文寫作經驗，整理出 AI 中文文案最常見的八大句法地雷以及配套的工作流建議。本 repo 只是把這些洞見整理成可被 AI 助手自動觸發的 Agent Skill —— **所有原始觀察、例子與寫作經驗都來自吳淡如老師本人**，強烈建議直接觀看原片。
+影片中，吳淡如老師以超過 50 年的中文寫作經驗，整理出 AI 中文文案最常見的八大句法地雷以及配套的工作流建議。本 repo 只是把這些內容整理成可被 AI 助手自動觸發的 Agent Skill —— **所有原始觀察、例子與寫作經驗都來自吳淡如老師本人**，強烈建議直接觀看原片。
 
 ---
 
 ## 在 ChatGPT / Gemini 上使用（不用寫程式）Use in ChatGPT / Gemini
 
-如果你不寫程式、平常只用 ChatGPT 或 Gemini 的網頁／App，可以走這條路。ChatGPT 和 Gemini 目前**不支援 Agent Skills 自動掃描**，但你可以把 `SKILL.md` 的內容塞進它們的「自訂指示」位置，得到 9 成的效果 — 少掉的 1 成只是「依關鍵字自動觸發」這件事，必須由你自己選擇進入對應的 GPT / Gem。
+如果你不寫程式、平常只用 ChatGPT 或 Gemini 的網頁／App，可以走這條路。ChatGPT 和 Gemini 目前**不支援 Agent Skills 自動掃描**，但你可以把 `SKILL.md` 的內容貼到它們的「自訂指示」位置，唯一缺的就是「依關鍵字自動觸發」，你得自己切到對應的 GPT / Gem。
 
 ### ChatGPT：建一個 Custom GPT
 
